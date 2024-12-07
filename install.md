@@ -1,4 +1,4 @@
-`
+```
 git clone --bare git@github.com:doon/cfg.git $HOME/.cfg
 function cfg {
    /usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME $@
@@ -13,3 +13,4 @@ if [ $? = 0 ]; then
 fi;
 cfg checkout
 cfg config status.showUntrackedFiles no
+```
